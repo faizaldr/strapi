@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "trackings",
+  "info": {
+    "singularName": "tracking",
+    "pluralName": "trackings",
+    "displayName": "Tracking"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "placeName": {
+      "type": "string"
+    },
+    "placeType": {
+      "type": "string"
+    },
+    "comment": {
+      "type": "text"
+    },
+    "latitude": {
+      "type": "float"
+    },
+    "longitude": {
+      "type": "float"
+    }
+  }
+}
