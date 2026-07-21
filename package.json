@@ -15,10 +15,10 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.25.0",
-    "@strapi/plugin-documentation": "^5.25.0",
-    "@strapi/plugin-users-permissions": "5.25.0",
-    "@strapi/strapi": "5.25.0",
+    "@strapi/plugin-cloud": "5.50.2",
+    "@strapi/plugin-documentation": "5.50.2",
+    "@strapi/plugin-users-permissions": "5.50.2",
+    "@strapi/strapi": "5.50.2",
     "better-sqlite3": "11.3.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
@@ -32,5 +32,6 @@
   "strapi": {
     "uuid": "5d112f40-ffaf-4116-a9e3-44c4f9a4c851",
     "installId": "801dd27f570d8c3ac704c12ace74565d28a035b539508fb6b72f3012384ffd10"
-  }
+  },
+  "devDependencies": {}
 }
